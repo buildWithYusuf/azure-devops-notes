@@ -1,0 +1,5 @@
+location             = "eastus"
+resource_group_name  = "yusuf-rg-resource"
+storage_account_name = "yusufstracc01"
+source_content       = "<h1> Ahoy this website is build using terrafor</h1>"
+index_document       = "index.html"
